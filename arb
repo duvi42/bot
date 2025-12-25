@@ -1,0 +1,5 @@
+bot-arbitragem/
+├─ main.py
+├─ bot.py
+├─ api.py
+├─ requirements.txt
